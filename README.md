@@ -6,9 +6,11 @@ Arachimera 是一款图形化神经网络编辑器。用户可以通过拖拽节
 
 > **项目暂不开源。** 本仓库仅用于发布可直接运行使用的单文件工具，不包含项目源代码。
 
+![Arachimera 图形化神经网络编辑器演示](docs/images/arachimera-demo.png)
+
 ## 下载与运行
 
-请前往 [Releases](https://github.com/keykylewu/Arachimera/releases) 下载最新发布的 `.exe` 文件。下载后可直接运行，无需安装。
+请前往 [Releases](https://github.com/OverevoStudio/Arachimera/releases) 下载最新发布的 `.exe` 文件。下载后可直接运行，无需安装。
 
 ## 核心功能
 

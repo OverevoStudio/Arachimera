@@ -6,9 +6,11 @@ Arachimera is a graphical neural network editor. Users can build computational g
 
 > **The project is not open source at this time.** This repository is used only to distribute a portable, single-file application; it does not contain the project source code.
 
+![Arachimera graphical neural network editor demonstration](docs/images/arachimera-demo.png)
+
 ## Download and Run
 
-Download the latest `.exe` file from [Releases](https://github.com/keykylewu/Arachimera/releases). The application can be run directly without installation.
+Download the latest `.exe` file from [Releases](https://github.com/OverevoStudio/Arachimera/releases). The application can be run directly without installation.
 
 ## Key Features
 
