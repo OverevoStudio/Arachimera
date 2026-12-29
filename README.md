@@ -1,5 +1,7 @@
 # Arachimera
 
+[简体中文](README.md) | [English](README.en.md)
+
 Arachimera 是一款图形化神经网络编辑器。用户可以通过拖拽节点、连接端口构建计算图，并进行模型训练、推理以及网络导入导出。
 
 > **项目暂不开源。** 本仓库仅用于发布可直接运行使用的单文件工具，不包含项目源代码。
@@ -23,6 +25,15 @@ Arachimera 是一款图形化神经网络编辑器。用户可以通过拖拽节
 2. 双击节点编辑配置；选中多个节点后，可使用 `Ctrl+G` 打包，使用 `Ctrl+Shift+G` 解包。
 3. 在训练管理中设置数据文件、输入类型、验证集、优化器、损失函数和训练参数，然后开始训练。
 4. 实际推理请导入包含权重的 `.agnm` 模型；需要查看或修改架构时可使用 `.agns` 文件。
+
+## 示例：8 点趋势分类
+
+[`examples/trend-classification/`](examples/trend-classification/) 提供了一个使用 CLS 和 PMA 的 Transformer 示例，用于识别 8 点数值序列的上升或下降趋势：
+
+- [`trend_8point_cls_pma_architecture.agns`](examples/trend-classification/trend_8point_cls_pma_architecture.agns)：不含权重的网络架构，适合查看和修改。
+- [`trend_8point_cls_pma_model.agnm`](examples/trend-classification/trend_8point_cls_pma_model.agnm)：包含训练后权重的模型，适合直接推理。
+
+导入方法和运行代码见[示例说明](examples/trend-classification/README.md)。
 
 ## 输入规范
 
