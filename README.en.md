@@ -5,6 +5,10 @@
 Arachimera is a graphical neural network editor. Users can build computational graphs by dragging nodes and connecting ports, then train models, run inference, and import or export networks.
 
 > **The project is not open source at this time.** This repository is used only to distribute a portable, single-file application; it does not contain the project source code.
+>
+> **Pre-release notice:** This software is currently in the **pre-release stage**. Features, the user interface, and file formats may continue to change.
+>
+> **Naming:** Arachimera is part of a larger project called **Arachneuro**. In some contexts, this software may also be referred to as **Arachneuro Graphical Network Editor**.
 
 ![Arachimera graphical neural network editor demonstration](docs/images/arachimera-demo.png)
 
